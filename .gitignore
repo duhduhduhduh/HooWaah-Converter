@@ -1,0 +1,12 @@
+# Build output
+build/
+dist/
+*.spec.bak
+__pycache__/
+*.pyc
+
+# Bundled ffmpeg: ~189 MB, fetched at build time. See README.
+bin/
+
+# Generated from Assets/ by extract_icons.py
+ui/img/
