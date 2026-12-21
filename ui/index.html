@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>HooWaaH</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <img class="wordmark" src="img/wordmark.png" alt="HooWaaH">
+  <div class="badges">
+    <span class="badge"><img src="img/feat-offline.png" alt="">Offline</span>
+    <span class="badge"><img src="img/feat-fast.png" alt="">Cepat</span>
+    <span class="badge"><img src="img/feat-batch.png" alt="">Batch</span>
+  </div>
+</header>
+
+<main>
+  <section id="dropzone" class="dropzone">
+    <img class="mascot" src="img/mascot.png" alt="">
+    <div class="dz-text">
+      <strong>Seret &amp; lepas file di sini</strong>
+      <span>Gambar, audio, atau video &mdash; sekaligus banyak juga boleh</span>
+      <button id="pick" class="btn ghost">Pilih file</button>
+    </div>
+  </section>
+
+  <section id="queue" class="queue hidden">
+    <div class="queue-head">
+      <h2><span id="count">0</span> file siap dikonversi</h2>
+      <button id="clear" class="link">Kosongkan</button>
+    </div>
+    <ul id="list"></ul>
+  </section>
+
+  <section id="controls" class="controls hidden">
+    <label class="field">
+      <span>Konversi semua ke</span>
+      <select id="bulk"><option value="">— pilih per file —</option></select>
+    </label>
+    <label class="field grow">
+      <span>Folder hasil</span>
+      <button id="outdir" class="picker" title="Klik untuk ganti folder">Sama dengan file asal</button>
+    </label>
+    <button id="go" class="btn primary">Konversi</button>
+    <button id="stop" class="btn danger hidden">Batal</button>
+  </section>
+
+  <section id="result" class="result hidden">
+    <span id="result-text"></span>
+    <button id="open" class="link">Buka folder</button>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
